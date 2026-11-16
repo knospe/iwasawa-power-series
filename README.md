@@ -4,7 +4,7 @@ This directory contains the computational code, algorithms, and numerical verifi
 
 > **Refined random matrix conjectures for zeros of $p$-adic $L$-functions**  
 > Heiko Knospe, Jiahe Shen, and Roger Van Peski  
-> *Preprint* (2026).
+> *Preprint* (2026) available at [https://arxiv.org/abs/2611.17706](https://arxiv.org/abs/2611.17706).
 
 ---
 
@@ -73,7 +73,7 @@ If you use this software or the accompanying data in your research, please cite:
 @article{KnospeShenVanPeski2026,
   author  = {Knospe, Heiko and Shen, Jiahe and Van Peski, Roger},
   title   = {Refined random matrix conjectures for zeros of $p$-adic $L$-functions},
-  journal = {Preprint},
+  journal = {Preprint arXiv:2611.17706},
   year    = {2026}
 }
 ```
